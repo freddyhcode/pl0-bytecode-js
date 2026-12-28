@@ -8,8 +8,9 @@ ejecute en una VM de pila, implementado en JavaScript.
 Requiere Node.js 20 o superior. Sin dependencias externas.
 
 ```bash
-npm start   # ejecuta src/cli.js
-npm test    # corre los tests con node --test
+npm start        # ejecuta src/cli.js
+npm test         # corre los tests con node --test
+npm run debug    # ejecuta debug/debug.js
 ```
 
 ## Gramática de PL/0 (EBNF)
