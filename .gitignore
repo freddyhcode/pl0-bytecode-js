@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cobertura de tests
+coverage/
+
+# Entorno y sistema
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
