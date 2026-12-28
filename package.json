@@ -2,7 +2,7 @@
   "name": "pl0-bytecode",
   "version": "1.0.0",
   "description": "Compilador PL/0 que genera bytecode y lo ejecuta en una VM de pila",
-  "main": "index.js",
+  "main": "src/cli.js",
   "scripts": {
     "test": "node --test",
     "start": "node src/cli.js"
