@@ -3,6 +3,15 @@
 Proyecto para aprender a construir un compilador PL/0 que genere bytecode y lo
 ejecute en una VM de pila, implementado en JavaScript.
 
+## Cómo iniciar
+
+Requiere Node.js 20 o superior. Sin dependencias externas.
+
+```bash
+npm start   # ejecuta src/cli.js
+npm test    # corre los tests con node --test
+```
+
 ## Gramática de PL/0 (EBNF)
 
 ```ebnf
