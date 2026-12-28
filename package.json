@@ -4,7 +4,8 @@
   "description": "Compilador PL/0 que genera bytecode y lo ejecuta en una VM de pila",
   "main": "index.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "start": "node src/cli.js"
   },
   "keywords": [],
   "author": "",
